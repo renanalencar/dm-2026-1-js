@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "dm-2026-1",
-    "slug": "dm-2026-1",
+    "name": "dm-2026-1-js",
+    "slug": "dm-2026-1-js",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -13,7 +13,7 @@
     },
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "br.com.renanalencar.dm20261",
+      "bundleIdentifier": "br.com.renanalencar.dm20261js",
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false
       }
@@ -25,7 +25,7 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "package": "br.com.renanalencar.dm20261"
+      "package": "br.com.renanalencar.dm20261js"
     },
     "web": {
       "favicon": "./assets/favicon.png"
