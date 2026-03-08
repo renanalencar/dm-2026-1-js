@@ -1,5 +1,11 @@
+import { SafeAreaProvider } from "react-native-safe-area-context";
+
 import News from "./components/News";
 
 export default function App() {
-  return <News />;
+  return (
+    <SafeAreaProvider>
+      <News />
+    </SafeAreaProvider>
+  );
 }
